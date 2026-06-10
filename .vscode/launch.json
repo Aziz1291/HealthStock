@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "HealthStockPro",
+            "request": "launch",
+            "mainClass": "healthstock.MainApp",
+            "projectName": "Projet",
+            "vmArgs": "--module-path \"C:/Workspaces/programs/javafx-sdk-21.0.11/lib\" --add-modules javafx.controls,javafx.fxml,javafx.graphics,javafx.base",
+            "classPaths": [
+                "${workspaceFolder}/bin",
+                "C:/Workspaces/programs/java-libraries/mysql-connector-j-9.7.0/mysql-connector-j-9.7.0.jar"
+            ]
+        }
+    ]
+}

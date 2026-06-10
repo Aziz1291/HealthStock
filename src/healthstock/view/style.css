@@ -1,0 +1,149 @@
+/* HealthStockPro — Global Stylesheet */
+
+/* ── Root / Background ─────────────────────────────── */
+.root {
+    -fx-background-color: #ECEFF1;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 13px;
+}
+
+/* ── Top navigation bar ────────────────────────────── */
+.top-bar {
+    -fx-background-color: #1565C0;
+    -fx-padding: 12 20;
+}
+.top-bar-green  { -fx-background-color: #00695C; -fx-padding: 12 20; }
+.top-bar-purple { -fx-background-color: #4527A0; -fx-padding: 12 20; }
+
+.top-bar-title {
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+.top-bar-user {
+    -fx-text-fill: #BBDEFB;
+    -fx-font-size: 13px;
+}
+
+/* ── Buttons ────────────────────────────────────────── */
+.btn-primary {
+    -fx-background-color: #1565C0;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-background-radius: 4;
+    -fx-padding: 8 16;
+}
+.btn-primary:hover { -fx-background-color: #1976D2; }
+
+.btn-success {
+    -fx-background-color: #2E7D32;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+    -fx-background-radius: 4;
+    -fx-padding: 8 16;
+}
+.btn-success:hover { -fx-background-color: #388E3C; }
+
+.btn-warning {
+    -fx-background-color: #E65100;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+    -fx-background-radius: 4;
+    -fx-padding: 8 16;
+}
+.btn-warning:hover { -fx-background-color: #EF6C00; }
+
+.btn-danger {
+    -fx-background-color: #C62828;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+    -fx-background-radius: 4;
+    -fx-padding: 8 16;
+}
+.btn-danger:hover { -fx-background-color: #D32F2F; }
+
+.btn-purple {
+    -fx-background-color: #6A1B9A;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+    -fx-background-radius: 4;
+    -fx-padding: 8 16;
+}
+.btn-purple:hover { -fx-background-color: #7B1FA2; }
+
+.btn-teal {
+    -fx-background-color: #00695C;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+    -fx-background-radius: 4;
+    -fx-padding: 8 16;
+}
+.btn-teal:hover { -fx-background-color: #00796B; }
+
+/* ── Text fields & inputs ───────────────────────────── */
+.text-field, .password-field, .combo-box {
+    -fx-background-color: white;
+    -fx-border-color: #B0BEC5;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-padding: 6 10;
+}
+.text-field:focused, .password-field:focused {
+    -fx-border-color: #1565C0;
+}
+
+/* ── TableView ──────────────────────────────────────── */
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #CFD8DC;
+}
+.table-view .column-header {
+    -fx-background-color: #E3F2FD;
+    -fx-font-weight: bold;
+}
+.table-row-cell:odd  { -fx-background-color: #F5F5F5; }
+.table-row-cell:even { -fx-background-color: white; }
+.table-row-cell:selected { -fx-background-color: #BBDEFB; -fx-text-fill: black; }
+
+/* ── Labels ─────────────────────────────────────────── */
+.section-title {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1565C0;
+}
+.status-label  { -fx-text-fill: #2E7D32; }
+.error-label   { -fx-text-fill: #C62828; }
+
+/* ── Login card ─────────────────────────────────────── */
+.login-card {
+    -fx-background-color: white;
+    -fx-padding: 40;
+    -fx-background-radius: 8;
+    -fx-effect: dropshadow(gaussian, #B0BEC5, 10, 0.3, 0, 2);
+    -fx-max-width: 380;
+}
+.login-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1565C0;
+}
+
+/* ── TabPane ────────────────────────────────────────── */
+.tab-pane .tab-header-area .tab {
+    -fx-background-color: #E3F2FD;
+    -fx-padding: 6 16;
+}
+.tab-pane .tab-header-area .tab:selected {
+    -fx-background-color: #1565C0;
+    -fx-text-fill: white;
+}
+.tab-pane .tab-header-area .tab .tab-label { -fx-text-fill: inherit; }
+
+/* ── TextArea ───────────────────────────────────────── */
+.text-area {
+    -fx-background-color: #F9FBE7;
+    -fx-border-color: #C5CAE9;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+}

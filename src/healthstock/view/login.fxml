@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="healthstock.controller.LoginController"
+      alignment="CENTER" spacing="14"
+      stylesheets="@style.css"
+      style="-fx-background-color: #ECEFF1; -fx-padding: 80;">
+
+    <VBox styleClass="login-card" spacing="14" alignment="CENTER">
+        <Label text="HealthStockPro" styleClass="login-title"/>
+        <Label text="Gestion de Stock Medical" style="-fx-text-fill: #546E7A;"/>
+        <Separator/>
+        <TextField fx:id="loginField" promptText="Identifiant" prefWidth="300" prefHeight="40"/>
+        <PasswordField fx:id="passField" promptText="Mot de passe" prefWidth="300" prefHeight="40" onAction="#handleLogin"/>
+        <Label fx:id="errLabel" text="" styleClass="error-label"/>
+        <Button text="Connexion" onAction="#handleLogin" prefWidth="300" prefHeight="40" styleClass="btn-primary"/>
+        <Button text="Inscrire un Etablissement" onAction="#handleRegister" prefWidth="300" prefHeight="36"
+                style="-fx-background-color: transparent; -fx-text-fill: #1565C0; -fx-cursor: hand; -fx-underline: true;"/>
+    </VBox>
+</VBox>

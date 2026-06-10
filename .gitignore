@@ -1,0 +1,9 @@
+# Ignore compiled classes
+bin/
+
+# Ignore Eclipse settings (optional, but keep project files unless user wants them ignored)
+.settings/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="healthstock.controller.ManagerController"
+            stylesheets="@style.css">
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="10" styleClass="top-bar-purple">
+            <Label text="HealthStockPro — Manager Portal" styleClass="top-bar-title"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Label fx:id="userLabel" style="-fx-text-fill: #D1C4E9;"/>
+            <Button text="Deconnexion" onAction="#handleLogout" styleClass="btn-danger"/>
+        </HBox>
+    </top>
+    <center>
+        <TabPane tabClosingPolicy="UNAVAILABLE" style="-fx-padding: 10;">
+
+            <Tab text="Mon Stock">
+                <VBox spacing="10" style="-fx-padding: 16;">
+                    <Label text="Produits de mon Etablissement" styleClass="section-title"/>
+                    <TableView fx:id="stockTable" VBox.vgrow="ALWAYS" prefHeight="420">
+                        <columns>
+                            <TableColumn fx:id="colProduit"  text="Produit"  prefWidth="320"/>
+                            <TableColumn fx:id="colQuantite" text="Quantite" prefWidth="150"/>
+                        </columns>
+                    </TableView>
+                    <Button text="Actualiser" onAction="#handleRefresh" prefHeight="34" styleClass="btn-primary"/>
+                    <Label fx:id="stockStatus" text="" styleClass="status-label"/>
+                </VBox>
+            </Tab>
+
+            <Tab text="Nouvelle Demande">
+                <VBox spacing="14" style="-fx-padding: 24;" alignment="TOP_CENTER">
+                    <Label text="Demander un produit au Fournisseur" styleClass="section-title"/>
+                    <ComboBox fx:id="cbProduit" promptText="Choisir un produit" prefWidth="320" prefHeight="38"/>
+                    <TextField fx:id="tfQuantite" promptText="Quantite demandee" prefWidth="320" prefHeight="38"/>
+                    <Button text="Envoyer la demande" onAction="#handleSendRequest" prefWidth="320" prefHeight="38" styleClass="btn-success"/>
+                    <Label text="— ou importer un fichier CSV —" style="-fx-text-fill: #9E9E9E;"/>
+                    <Button text="Importer demandes (CSV)" onAction="#handleImport" prefWidth="320" prefHeight="38" styleClass="btn-primary"/>
+                    <Label fx:id="reqStatus" text="" styleClass="status-label"/>
+                </VBox>
+            </Tab>
+
+            <Tab text="Mes Demandes">
+                <VBox spacing="10" style="-fx-padding: 16;">
+                    <Label text="Historique de mes demandes" styleClass="section-title"/>
+                    <TableView fx:id="demandesTable" VBox.vgrow="ALWAYS" prefHeight="420">
+                        <columns>
+                            <TableColumn fx:id="colDProduit"  text="Produit"   prefWidth="200"/>
+                            <TableColumn fx:id="colDQuantite" text="Quantite"  prefWidth="100"/>
+                            <TableColumn fx:id="colDStatut"   text="Statut"    prefWidth="120"/>
+                            <TableColumn fx:id="colDRaison"   text="Raison rejet" prefWidth="240"/>
+                        </columns>
+                    </TableView>
+                    <Button text="Actualiser" onAction="#handleRefresh" prefHeight="34" styleClass="btn-primary"/>
+                </VBox>
+            </Tab>
+
+        </TabPane>
+    </center>
+</BorderPane>

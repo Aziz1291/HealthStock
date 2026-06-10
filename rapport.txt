@@ -1,0 +1,24 @@
+Produit;Quantite;Destination
+Alcool 70;90;Stock Central
+Amoxicilline 1g;250;Stock Central
+Aspirine 500mg;250;Stock Central
+Dolipraneee 1000mg;600;Stock Central
+Gants Steriles;1000;Stock Central
+Ibuprofene 400mg;400;Stock Central
+Masques Chirurgicaux;700;Stock Central
+Paracetamol 500mg;500;Stock Central
+Serum Physiologique;200;Stock Central
+Sparadrap;150;Stock Central
+Alcool 70;10;Hopital Ibn Sina
+Gants Steriles;80;Hopital Ibn Sina
+Masques Chirurgicaux;100;Hopital Ibn Sina
+Paracetamol 500mg;40;Hopital Ibn Sina
+Serum Physiologique;20;Hopital Ibn Sina
+Amoxicilline 1g;50;Hopital Mohammed V
+Ibuprofene 400mg;30;Hopital Mohammed V
+Masques Chirurgicaux;100;Hopital Mohammed V
+Paracetamol 500mg;50;Hopital Mohammed V
+Alcool 70;15;Pharmacie Al Amal
+Amoxicilline 1g;35;Pharmacie Al Amal
+Aspirine 500mg;45;Pharmacie Centrale
+Dolipraneee 1000mg;60;Pharmacie Centrale
